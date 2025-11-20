@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: testingTutorial.TestEqualsAndHashcode
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.053 s <<< FAILURE! -- in testingTutorial.TestEqualsAndHashcode
+testingTutorial.TestEqualsAndHashcode.lecturerHashcodeContractIsBroken -- Time elapsed: 0.006 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: equals 相等的对象必须具有相同的 hashCode（Lecturer 违反此契约） ==> expected: <830195393> but was: <814650356>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:559)
+	at testingTutorial.TestEqualsAndHashcode.lecturerHashcodeContractIsBroken(TestEqualsAndHashcode.java:29)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
